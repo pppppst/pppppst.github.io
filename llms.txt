@@ -1,0 +1,27 @@
+# Pst's Blog
+
+> 计算机、具身智能相关学习记录
+
+由 pppppst 维护。
+
+## 文章
+
+- [事情不会像你想象得那样无可救药](https://pppppst.github.io/2026/11/01/%E4%BA%8B%E6%83%85%E4%B8%8D%E4%BC%9A%E5%AE%8C%E8%9B%8B/index.md)
+- [Hello World 2.0](https://pppppst.github.io/2026/11/01/hello%20world2.0/index.md): 开山之作2.0版本 调整这个博客的用途与内容方向。
+- [生命在于运动，受伤在于运动](https://pppppst.github.io/2026/09/28/%E7%94%9F%E5%91%BD%E5%9C%A8%E4%BA%8E%E8%BF%90%E5%8A%A8%EF%BC%8C%E5%8F%97%E4%BC%A4%E5%9C%A8%E4%BA%8E%E8%BF%90%E5%8A%A8/index.md)
+- [Hello World](https://pppppst.github.io/2026/09/01/blog-ready/index.md): 是开山之作，庆祝博客的诞生，并简单记录这个博客的用途与内容方向。
+
+## 许可与 AI 使用偏好
+
+- 许可: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- AI 使用: allow-search
+- AI 训练偏好: deny
+- 完整说明: https://pppppst.github.io/rights/
+
+## 资源
+
+- [sitemap.xml](https://pppppst.github.io/sitemap.xml): 所有可索引页面
+- [atom.xml](https://pppppst.github.io/atom.xml): 最新文章与碎碎念
+- [归档](https://pppppst.github.io/archives/): 按时间排列的全部文章
+- [AI 阅读导航](https://pppppst.github.io/ai/): 面向人类的机器可读资源说明
+- [版权与内容使用政策](https://pppppst.github.io/rights/): 许可、署名与 AI 使用偏好

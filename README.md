@@ -17,7 +17,7 @@
 
 ## 本地开发
 
-需要 Node.js 20 与 pnpm 10。
+需要 Node.js 22 或更高版本，以及 pnpm 10。
 
 ```bash
 pnpm install
@@ -44,6 +44,10 @@ pnpm run verify
 生成配置，把 `repo_id`、`category_id` 写入根目录 `_config.panda.yml`，再把同文件的
 `comments.use` 改为 `Giscus`。未完成这一步时评论保持关闭。
 
+登录 Giscus 后，站主 `pppppst` 可通过「管理此讨论的全部评论」删除任意评论或回复。其他读者通过「删除我在此讨论的评论」管理自己发布的内容。打开讨论后，使用同一 GitHub 账号，在目标评论的「…」菜单中选择 **Delete** 并确认。
+
+删除权限由 GitHub 服务端校验。要让站主独享删除他人评论的权限，发布仓的写权限须仅授予站主。GitHub 也允许拥有仓库写权限的协作者删除他人评论。启用 `ENABLE_COMMENT_REBUILD` 后，删除会触发重建，刷新碎碎念评论区的展开状态。
+
 源码仓 `pppppst/pst-blog` 需要：
 
 - Secrets：`PAGES_DEPLOY_TOKEN`；启用碎碎念评论计数时再配置 `GH_DISCUSSION_TOKEN`
@@ -61,6 +65,6 @@ pnpm run verify
 
 ## 来源与许可
 
-站点框架使用 [hexo-theme-panda](https://github.com/SpeechlessPanda/hexo-theme-panda) 1.1.6，源码内置于 `themes/panda/`，基于上游提交 `208dbaf83751f6760adc6afd5c588060c616f637`。Panda 源自 Butterfly 5.7.0，Apache-2.0 许可证和 NOTICE 原样保留。未复制上游文章、碎碎念、友链或个人资料。
+站点框架使用 [hexo-theme-panda](https://github.com/SpeechlessPanda/hexo-theme-panda) 1.2.1，源码内置于 `themes/panda/`，基于上游提交 `b4b9996fab1ff0ca13529fe5b3d94c5094ab411f`（含发布后的灯箱修复）。Panda 源自 Butterfly 5.7.0，Apache-2.0 许可证和 NOTICE 原样保留。未复制上游文章、碎碎念、友链或个人资料。
 
 站点文字和明暗背景配置统一放在 `_config.panda.yml`。本次迁移说明及后续更新注意事项见 [Panda 主题维护](docs/panda-theme.md)。
